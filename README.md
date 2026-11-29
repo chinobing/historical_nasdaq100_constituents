@@ -8,7 +8,7 @@ List of Nasdaq 100 historical constituents from 2026/09/08 to present. CSV forma
 
 
 ## Latest Changes
-NASDAQ-100 Constituents Auto Renew at **2026-11-29 05:24:51**
+NASDAQ-100 Constituents Auto Renew at **2026-11-29 19:52:57**
 
 | date       | added_tickers   | removed_tickers   |
 |:-----------|:----------------|:------------------|
