@@ -8,7 +8,7 @@ AMZN,Amazon,US0231351067,Consumer Discretionary,Catalog/Specialty Distribution,2
 AEP,American Electric Power,US0255371017,Utilities,Electric Utilities,2026-12-26
 AMGN,Amgen,US0311621009,Health Care,Biotechnology,2026-12-26
 ADI,Analog Devices,US0326541051,Technology,Semiconductors,2026-12-26
-ANT,Anthropic,,Technology,Software,2026-12-26
+ANT,Anthropic,US03703U1079,Technology,Software,2026-12-26
 AAPL,Apple Inc.,US0378331005,Technology,Computer Hardware,2026-12-26
 AMAT,Applied Materials,US0382221051,Technology,Semiconductors,2026-12-26
 APP,AppLovin,US03831W1080,Technology,Software,2026-12-26
@@ -39,9 +39,9 @@ FAST,Fastenal,US3119001044,Industrials,Construction & Materials,2026-12-26
 FER,Ferrovial,NL0015001FS8,Industrials,"Military, Government, Technical",2026-12-26
 FTNT,Fortinet,US34959E1091,Technology,Computer Peripheral Equipment,2026-12-26
 GEHC,GE HealthCare,US36266G1076,Health Care,Medical Electronics,2026-12-26
-GM,General Motors,,Consumer Discretionary,Automobiles,2026-12-26
+GM,General Motors,US37045V1008,Consumer Discretionary,Automobiles,2026-12-26
 GILD,Gilead Sciences,US3755581036,Health Care,Biotechnology,2026-12-26
-HLT,Hilton Worldwide,,Consumer Discretionary,Hotels and Motels,2026-12-26
+HLT,Hilton Worldwide,US43300A2033,Consumer Discretionary,Hotels and Motels,2026-12-26
 HONA,Honeywell Aerospace,US43849R1059,Industrials,Aerospace,2026-12-26
 HON,Honeywell Technologies,US4385162056,Industrials,Diversified Industrials,2026-12-26
 IDXX,Idexx Laboratories,US45168D1046,Health Care,Biotechnology,2026-12-26
@@ -49,14 +49,14 @@ INTC,Intel,US4581401001,Technology,Semiconductors,2026-12-26
 INTU,Intuit,US4612021034,Technology,Computer Software,2026-12-26
 ISRG,Intuitive Surgical,US46120E6023,Health Care,Industrial Specialties,2026-12-26
 KDP,Keurig Dr Pepper,US49271V1008,Consumer Staples,Soft Drinks,2026-12-26
-KMB,Kimberly-Clark,,Consumer Staples,Personal Products,2026-12-26
+KMB,Kimberly-Clark,US4943681035,Consumer Staples,Personal Products,2026-12-26
 KLAC,KLA Corporation,US4824801009,Technology,Electronic Components,2026-12-26
 LRCX,Lam Research,US5128073062,Technology,Industrial Machinery,2026-12-26
 LIN,Linde plc,IE000S9YS762,Basic Materials,Major Chemicals,2026-12-26
 LITE,Lumentum,US55024U1097,Technology,Communication Equipment,2026-12-26
 MAR,Marriott International,US5719032022,Consumer Discretionary,Hotels and Motels,2026-12-26
 MRVL,Marvell Technology,US5738741041,Technology,Semiconductors,2026-12-26
-MDLN,Medline Inc.,,Health Care,Medical Equipment,2026-12-26
+MDLN,Medline Inc.,US58507V1070,Health Care,Medical Equipment,2026-12-26
 MELI,Mercado Libre,US58733R1023,Consumer Discretionary,Catalog/Specialty Distribution,2026-12-26
 META,Meta Platforms,US30303M1027,Technology,Software,2026-12-26
 MU,Micron Technology,US5951121038,Technology,Semiconductors,2026-12-26
