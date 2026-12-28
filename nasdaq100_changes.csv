@@ -2,4 +2,4 @@ date,added_tickers,removed_tickers
 2026-09-19,,['KHC']
 2026-10-07,,['WBD']
 2026-10-10,['MRNA'],
-2026-12-21,"['MDLN', 'HLT', 'ANT', 'GM', 'KMB']","['ALNY', 'MCHP', 'CRWV', 'ODFL', 'DXCM']"
+2026-12-21,"['KMB', 'HLT', 'GM', 'MDLN', 'ANT']","['DXCM', 'MCHP', 'ODFL', 'ALNY', 'CRWV']"
