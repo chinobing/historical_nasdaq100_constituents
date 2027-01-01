@@ -8,11 +8,11 @@ List of Nasdaq 100 historical constituents from 2026/09/08 to present. CSV forma
 
 
 ## Latest Changes
-NASDAQ-100 Constituents Auto Renew at **2027-01-01 05:12:20**
+NASDAQ-100 Constituents Auto Renew at **2027-01-01 19:24:22**
 
 | date       | added_tickers                       | removed_tickers                          |
 |:-----------|:------------------------------------|:-----------------------------------------|
-| 2026-12-21 | ['ANT', 'GM', 'MDLN', 'KMB', 'HLT'] | ['ALNY', 'DXCM', 'MCHP', 'ODFL', 'CRWV'] |
+| 2026-12-21 | ['MDLN', 'ANT', 'KMB', 'HLT', 'GM'] | ['ODFL', 'CRWV', 'MCHP', 'DXCM', 'ALNY'] |
 | 2026-10-10 | ['MRNA']                            | nan                                      |
 | 2026-10-07 | nan                                 | ['WBD']                                  |
 | 2026-09-19 | nan                                 | ['KHC']                                  |
